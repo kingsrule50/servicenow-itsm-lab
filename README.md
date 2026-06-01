@@ -4,6 +4,26 @@ I built and documented end-to-end IT Service Management workflows in ServiceNow,
 
 ---
 
+## ⚠️ The Problem This Lab Addresses
+
+In many IT organizations, support teams lack a structured, standardized system for tracking, prioritizing, and resolving the issues that end users report every day. Without a proper ITSM platform, incidents get logged in emails or spreadsheets, accountability is unclear, resolution steps go undocumented, and there is no audit trail to show what was done or how long it took. This creates real operational risk:
+
+- Users experience longer wait times because tickets are not properly triaged or assigned
+- IT teams have no visibility into recurring issues, making it impossible to identify root causes or trends
+- Change requests are approved informally with no rollback planning, testing documentation, or stakeholder sign-off — increasing the risk of outages
+- Service requests have no standardized intake form, leading to incomplete information and back-and-forth between users and IT
+- Leadership has no reporting data to measure team performance, ticket volumes, or resolution times
+
+This lab addresses all of these gaps by implementing a structured ITSM workflow in ServiceNow:
+
+- **Incident Management** — I created, investigated, documented, and resolved a real incident ticket through the full lifecycle, with work notes and resolution records at every stage
+- **Service Catalog** — I built a self-service request form with custom variables so end users can submit properly structured hardware requests without emailing IT directly
+- **Change Management** — I created a Normal change request with a full planning package — implementation plan, backout plan, and test plan — and routed it through CAB approval before any work began
+- **Reporting & Analytics** — I built reports to give IT leadership visibility into incident volume by priority, workload distribution by agent, and open incidents by assignment group
+
+
+---
+
 ## 🛠️ Environment
 
 | Item | Detail |

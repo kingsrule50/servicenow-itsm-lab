@@ -1,6 +1,6 @@
 # ServiceNow ITSM Lab
 
-A hands-on lab where I practiced core IT Service Management (ITSM) workflows using a free ServiceNow Developer instance. I created and resolved an incident, built a service catalog item with a custom request form, submitted and approved a change request through the CAB workflow, and built reports to analyze incident data — all skills directly applicable to IT support and ITSM roles.
+I built and documented end-to-end IT Service Management workflows in ServiceNow, covering incident lifecycle management, service catalog configuration, change request submission through a CAB approval process, and operational reporting — demonstrating the hands-on ITSM skills required for IT support and service desk roles.
 
 ---
 
@@ -266,7 +266,7 @@ servicenow-itsm-lab/
 6. I reviewed the full change summary displayed on the approval record and clicked **Approve**.
 7. I confirmed the change state moved to **Scheduled** with the "Approved Change Request: CHG0030001" banner displayed and Bernard Laboy showing as Approved in the approvers list.
 
-> **Bonus:** I continued progressing the change through Implement → Review → Closed to practice the full end-to-end ITSM change lifecycle beyond what the lab required.
+> **Bonus:** I continued progressing the change through Implement → Review → Closed to demonstrate the complete end-to-end ITSM change lifecycle beyond what the lab required.
 
 ### Screenshots
 
@@ -476,8 +476,9 @@ servicenow-itsm-lab/
 - Service Catalog design and variable configuration
 - Change Management and CAB approval process
 - Report building and incident analytics
-- ITSM documentation practices (work notes, resolution notes, closure information)
+- ITSM documentation (work notes, resolution notes, closure information)
 
 ---
 
 *Lab completed as part of an IT Service Management course. ServiceNow Developer instance provided free at [developer.servicenow.com](https://developer.servicenow.com).*
+

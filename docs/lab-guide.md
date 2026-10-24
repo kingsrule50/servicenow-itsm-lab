@@ -1,10 +1,10 @@
-# ServiceNow ITSM Lab — Original Guide
+# ServiceNow ITSM Lab — Lab Guide
 
-This document preserves the original lab instructions as assigned.
+This document lists the tasks I followed in this lab. The two setup sections were completed before Part 1 and are not documented in the README.
 
 ---
 
-## Part 1 - Create Your Free ServiceNow Environment
+## Setup A - Create Your Free ServiceNow Environment
 1. Go to developer.servicenow.com.
 2. Create a free account.
 3. Sign in and click Request Instance.
@@ -13,7 +13,7 @@ This document preserves the original lab instructions as assigned.
 6. Open the email from ServiceNow and save your login information.
 7. Sign in to your new ServiceNow environment.
 
-## Part 2 - Explore ServiceNow
+## Setup B - Explore ServiceNow
 1. Locate the Incident area.
 2. Locate the Problem area.
 3. Locate the Change area.
@@ -21,7 +21,7 @@ This document preserves the original lab instructions as assigned.
 5. Locate the Reports area.
 6. Spend a few minutes clicking through each section.
 
-## Part 3 - Create an Incident Ticket
+## Part 1 - Create an Incident Ticket
 1. Open Service Desk > Incidents > New.
 2. Create a ticket for a user who cannot access Outlook.
 3. Select Software as the category.
@@ -33,7 +33,7 @@ This document preserves the original lab instructions as assigned.
 9. Click Submit.
 10. Write down the incident number.
 
-## Part 4 - Work and Resolve the Incident
+## Part 2 - Work and Resolve the Incident
 1. Open the incident you created.
 2. Change the status to In Progress.
 3. Assign the ticket to yourself.
@@ -42,7 +42,7 @@ This document preserves the original lab instructions as assigned.
 6. Change the status to Resolved.
 7. Change the status to Closed.
 
-## Part 5 - Create a Service Catalog Item
+## Part 3 - Create a Service Catalog Item
 1. Open Service Catalog.
 2. Select Maintain Items and click New.
 3. Create an item named New Laptop Request.
@@ -52,7 +52,7 @@ This document preserves the original lab instructions as assigned.
 7. Assign the item to the IT Hardware Team.
 8. Save the item.
 
-## Part 6 - Create the Request Form
+## Part 4 - Create the Request Form
 1. Open the Variables section.
 2. Add a field called Requester Name.
 3. Add a field called Business Justification.
@@ -61,7 +61,7 @@ This document preserves the original lab instructions as assigned.
 6. Save the form.
 7. Preview the form and confirm all fields appear correctly.
 
-## Part 7 - Create a Change Request
+## Part 5 - Create a Change Request
 1. Open Change > New.
 2. Create a change request for a Windows security update.
 3. Select Software as the category.
@@ -71,7 +71,7 @@ This document preserves the original lab instructions as assigned.
 7. Enter a planned end date.
 8. Add a description explaining the update.
 
-## Part 8 - Submit for Approval
+## Part 6 - Submit for Approval
 1. Add a testing plan.
 2. Add a rollback plan.
 3. Click Request Approval.
@@ -79,7 +79,7 @@ This document preserves the original lab instructions as assigned.
 5. Approve the request.
 6. Confirm the change moves to Scheduled status.
 
-## Part 9 - Create Reports
+## Part 7 - Create Reports
 1. Open Reports and select Create New.
 2. Create a report named Incident Volume by Priority.
 3. Choose Incident as the data source.
@@ -87,7 +87,7 @@ This document preserves the original lab instructions as assigned.
 5. Group the data by Priority.
 6. Run the report and save it.
 
-## Part 10 - Create Additional Reports
+## Part 8 - Create Additional Reports
 1. Create a report showing Mean Time to Resolution.
 2. Create a report showing Open Incidents by Assigned Agent.
 3. Save both reports.

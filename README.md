@@ -145,7 +145,7 @@ servicenow-itsm-lab/
 
 Reviewing the resolved record, I identified two data-quality issues I would correct in a production service desk:
 
-- **Resolution code:** I selected *Resolved by change*, but this fix (rebuilding the Outlook profile and re-adding the Exchange account) was a direct workaround performed by the service desk, not a change request. *Solved (Permanently)* is the accurate code. Resolution codes feed reporting on how incidents are fixed, so the wrong code skews that data.
+- **Resolution code:** I selected *Resolved by change*, but this fix (rebuilding the Outlook profile and re-adding the Exchange account) was a fix performed directly by the service desk, not a change request. *Solved (Permanently)* is the accurate code. Resolution codes feed reporting on how incidents are fixed, so the wrong code skews that data.
 - **Resolved By:** The field recorded *admin Administrator* because I was logged in to the instance as the admin account while the ticket was assigned to me. In practice, agents should work tickets under their own named account so the audit trail shows who actually performed each action.
 
 ---
